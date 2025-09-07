@@ -1,0 +1,38 @@
+.container {
+  width: 100px;
+  height: 100px;
+  display: inline-block;
+}
+
+.card {
+  border-radius: 10px;
+  width: 70px;
+  height: 100px;
+  background-color: white;
+  padding-top: 14px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer
+}
+
+.down .card {
+  background-color: #666;
+}
+
+.card p {
+  color: #333;
+  margin: 0;
+}
+
+.red .card p {
+  color: red;
+}
+
+.down .card p {
+  opacity: 0;
+}
+
+.faded {
+  opacity: 0.5;
+}
